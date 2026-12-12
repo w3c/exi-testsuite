@@ -1,6 +1,8 @@
 # exi-testsuite
 [EXI WG](https://www.w3.org/XML/EXI/) test suite
 
+For the repository's origins and how its test suites relate to the W3C EXI measurement, interoperability, and Profile frameworks and to Canonical EXI, see [HISTORY.md](HISTORY.md).
+
 ## Requirements
 
 * ant 
